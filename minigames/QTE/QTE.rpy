@@ -56,6 +56,7 @@ screen scr_qte(word="", time=5.0, length=5):
         timer .1 action Return(True)
     # шкала времени
     bar value StaticValue(qteTime, qteMaxTime) align(.5, .1) xmaximum 600
+    text "Раскладка: RU" align(.5, .9) size 24
 
 
 init:
