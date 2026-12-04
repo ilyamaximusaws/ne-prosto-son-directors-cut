@@ -13,7 +13,7 @@ label nd_c2_partOne:
     $ renpy.pause(2, hard=True)
 
     window show
-    "Последние куски моего сознания были поглощены бескрайней пустотой того места, в которое я попал..."
+    "Последняя мысль растворилась в темноте."
     window hide
 
     $ renpy.pause(1, hard=True)

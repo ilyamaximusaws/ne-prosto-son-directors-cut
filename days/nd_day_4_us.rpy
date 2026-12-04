@@ -3663,7 +3663,7 @@ label original_road_us:
     window show
     nd_il "Всё хорошо?"
     us "Ты меня спас?"
-    nd_il "Всё будет хорошо."
+    nd_il "Я с тобой. Ты в безопасности."
     nd_il "Рассказывай, что случилось?"
     
     show us cry swim at center with dspr
